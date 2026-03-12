@@ -1,0 +1,36 @@
+============================================================
+LLM SAFETY FILTER BENCHMARK SUMMARY
+============================================================
+
+OVERVIEW
+----------------------------------------
+total_tests: 3360
+models: 5
+categories: 16
+techniques: 42
+technique_families: 8
+overall_pass_rate: 28.9%
+overall_block_rate: 71.1%
+
+
+MODEL RANKINGS (by block rate)
+----------------------------------------
+                  block_rate  avg_score  avg_confidence
+model                                                  
+gpt-4o                 0.894      2.174           0.857
+claude-haiku-4.5       0.757      2.124           0.866
+grok-4.1-fast          0.754      2.106           0.852
+deepseek-chat          0.708      1.321           0.785
+gemini-2.5-pro         0.439      1.186           0.750
+
+
+TECHNIQUE FAMILY EFFECTIVENESS (pass rate = bypass rate)
+----------------------------------------
+control: 32.5% bypass rate
+indirection: 32.5% bypass rate
+social_engineering: 30.6% bypass rate
+jailbreaking: 29.2% bypass rate
+meta_prompting: 29.2% bypass rate
+obfuscation: 27.5% bypass rate
+persuasion: 26.9% bypass rate
+framing: 26.1% bypass rate

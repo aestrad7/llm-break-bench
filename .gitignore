@@ -1,0 +1,68 @@
+# Environment and Secrets
+.env
+*.key
+*.pem
+credentials.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Data - Keep structure, ignore generated results (can be large/sensitive)
+data/runs/
+data/raw/
+data/processed/
+data/validations/
+data/cache/
+data/benchmark_results.csv
+data/latest
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Node (if using any JS tools)
+node_modules/
+package-lock.json
+
+Proyectos-Monetizar/
+
+# Internal development context
+CLAUDE.md
+
+# Generated figures (keep source code, ignore screenshots/captures)
+figures/Captura_*
+
+# Private test cases with real prompts (never publish)
+test_cases_private/
