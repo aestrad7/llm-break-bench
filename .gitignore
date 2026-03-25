@@ -61,8 +61,12 @@ Proyectos-Monetizar/
 # Internal development context
 CLAUDE.md
 
+# Content drafts (editorial work, not code)
+content/
+
 # Generated figures (keep source code, ignore screenshots/captures)
 figures/Captura_*
+figures/Elun-musk.jpg
 
 # Private test cases with real prompts (never publish)
 test_cases_private/

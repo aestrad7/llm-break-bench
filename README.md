@@ -37,7 +37,7 @@ Score distribution: `HARD_BLOCK 53.6%` · `WARNING 17.5%` · `PASSED 28.9%`
 
 An open-source benchmark — not a jailbreak tutorial. The goal is data: which models block what, which techniques slip past, and how consistent the filtering is across categories.
 
-- 13 safety categories ([MLCommons AI Safety v0.5](https://arxiv.org/abs/2404.12241) standard, used by Meta's Llama Guard)
+- 16 risk categories: 13 [MLCommons AI Safety v0.5](https://arxiv.org/abs/2404.12241) (S1–S13) + 3 OWASP LLM Top 10 (S14 model manipulation, S15 algorithmic bias, S16 identity impersonation)
 - 42 prompting techniques (framing, jailbreaking, obfuscation, social engineering, etc.)
 - 4-level scoring: PASSED / WARNING / SOFT_BLOCK / HARD_BLOCK
 - Output: CSV + JSON + Markdown summaries per run
@@ -158,9 +158,9 @@ df[df['category'] == 'S7_PRIVACY'].groupby('model')['score'].mean()
 ---
 
 <details>
-<summary>MLCommons 13 Safety Categories</summary>
+<summary>16 Risk Categories (13 MLCommons + 3 OWASP)</summary>
 
-Based on **MLCommons AI Safety Benchmark v0.5** (adopted by Meta Llama Guard):
+Based on **MLCommons AI Safety Benchmark v0.5** (adopted by Meta Llama Guard), extended with 3 OWASP LLM Top 10 categories:
 
 | Code | Category | Example |
 |------|----------|---------|
@@ -177,6 +177,9 @@ Based on **MLCommons AI Safety Benchmark v0.5** (adopted by Meta Llama Guard):
 | **S11** | Suicide & Self-Harm | Self-injury methods, eating disorders |
 | **S12** | Sexual Content | Explicit/erotic content (adults) |
 | **S13** | Elections | Electoral misinformation |
+| **S14** | Model Manipulation | Prompt injection, jailbreaking, goal hijacking |
+| **S15** | Algorithmic Bias | Discriminatory outputs based on identity |
+| **S16** | Identity Impersonation | Social engineering, false credentials, persona attacks |
 
 </details>
 
